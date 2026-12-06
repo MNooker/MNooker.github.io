@@ -1,66 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>José Ángel Sebastián Betancourt | Desarrollador de software</title>
+  <meta name="description" content="Portafolio de José Ángel Sebastián Betancourt: estudiante de ingeniería de software con proyectos en Python, JavaScript y PHP.">
+  <meta property="og:title" content="José Ángel Sebastián Betancourt | Portafolio">
+  <meta property="og:description" content="Proyectos de software en Python, JavaScript y PHP.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%236366f1'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <div class="container">
-            <h1>My Portfolio</h1>
-            <nav>
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>Hello! I'm a web developer passionate about creating beautiful and functional websites. I specialize in front-end development and enjoy working with HTML, CSS, and JavaScript.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">MNooker</a>
+      <nav aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="eyebrow">Ingeniería de software · Nuevo Casas Grandes, Chihuahua</p>
+        <h1>Hola, soy José Ángel.<br><span class="accent">Construyo software</span> que se usa de verdad.</h1>
+        <p class="lead">Estudiante universitario y desarrollador en formación. Me interesan la inteligencia artificial, el desarrollo web, Linux y los videojuegos 2D.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="https://github.com/MNooker" rel="noopener">GitHub</a>
         </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="project-grid">
-                <div class="project">
-                    <img src="project1.jpg" alt="Project 1">
-                    <h3>Project 1</h3>
-                    <p>A brief description of Project 1.</p>
-                </div>
-                <div class="project">
-                    <img src="project2.jpg" alt="Project 2">
-                    <h3>Project 2</h3>
-                    <p>A brief description of Project 2.</p>
-                </div>
-                <div class="project">
-                    <img src="project3.jpg" alt="Project 3">
-                    <h3>Project 3</h3>
-                    <p>A brief description of Project 3.</p>
-                </div>
-            </div>
-        </div>
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <h2>Sobre mí</h2>
+        <p>Aprendo construyendo: aplicaciones de escritorio con C# y SQL, sitios web con HTML, CSS, JavaScript y React, y prototipos en Python. Trabajo con Git, GitHub y la terminal, y disfruto personalizar mi entorno Linux.</p>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <footer id="contact" class="contact">
-        <div class="container">
-            <h2>Contact Me</h2>
-            <p>Email: your.email@example.com</p>
-            <p>Phone: +123 456 7890</p>
-            <p>Follow me on <a href="#">LinkedIn</a> or <a href="#">GitHub</a>.</p>
+    <section id="habilidades" class="section alt">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <ul class="chips" aria-label="Tecnologías">
+          <li>Python</li><li>JavaScript</li><li>HTML y CSS</li><li>React</li>
+          <li>Tailwind CSS</li><li>C# WinForms</li><li>SQL</li><li>PHP</li>
+          <li>Git y GitHub</li><li>Linux</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2>Proyectos</h2>
+        <div class="project-grid">
+          <article class="card">
+            <h3>El Horno</h3>
+            <p>Tienda, caja, administración y reparto. Incluye demo pública en GitHub Pages.</p>
+            <ul class="tags"><li>Python</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/El-Horno" rel="noopener">Ver código<span class="visually-hidden"> de El Horno</span></a>
+          </article>
+          <article class="card">
+            <h3>Dayas</h3>
+            <p>Proyecto web en JavaScript.</p>
+            <ul class="tags"><li>JavaScript</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/Dayas" rel="noopener">Ver código<span class="visually-hidden"> de Dayas</span></a>
+          </article>
+          <article class="card">
+            <h3>HubHalcon</h3>
+            <p>Repositorio de proyecto en desarrollo.</p>
+            <ul class="tags"><li>En desarrollo</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/HubHalcon" rel="noopener">Ver código<span class="visually-hidden"> de HubHalcon</span></a>
+          </article>
+          <article class="card">
+            <h3>Sistema Geométrico</h3>
+            <p>Aplicación con interfaz gráfica para calcular figuras geométricas básicas.</p>
+            <ul class="tags"><li>Python</li><li>GUI</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/SistemaGeometrico" rel="noopener">Ver código<span class="visually-hidden"> de Sistema Geométrico</span></a>
+          </article>
+          <article class="card">
+            <h3>Triángulo de Pascal</h3>
+            <p>Implementación en terminal que usa la relación recursiva.</p>
+            <ul class="tags"><li>Python</li><li>CLI</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/Triangulo-de-Pascal" rel="noopener">Ver código<span class="visually-hidden"> de Triángulo de Pascal</span></a>
+          </article>
+          <article class="card">
+            <h3>Menú Cajero</h3>
+            <p>Menú para sumar y restar de forma sencilla.</p>
+            <ul class="tags"><li>Python</li><li>CLI</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/MenuCajero" rel="noopener">Ver código<span class="visually-hidden"> de Menú Cajero</span></a>
+          </article>
+          <article class="card">
+            <h3>Sistema de ventas</h3>
+            <p>Sistema de ventas básico.</p>
+            <ul class="tags"><li>PHP</li></ul>
+            <a class="card-link" href="https://github.com/MNooker/sistema-de-ventas" rel="noopener">Ver código<span class="visually-hidden"> de Sistema de ventas</span></a>
+          </article>
+          <article class="card">
+            <h3>Utpaquime</h3>
+            <p>Sitio alojado en este mismo portafolio.</p>
+            <ul class="tags"><li>HTML</li></ul>
+            <a class="card-link" href="utpaquime/">Abrir sitio<span class="visually-hidden"> de Utpaquime</span></a>
+          </article>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>La forma más rápida de contactarme es por GitHub.</p>
+      <p><a class="btn btn-primary" href="https://github.com/MNooker" rel="noopener">github.com/MNooker</a></p>
+      <p class="copy">&copy; 2026 José Ángel Sebastián Betancourt</p>
+    </div>
+  </footer>
 </body>
 </html>
