@@ -3,22 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nooker · Desarrollador full stack</title>
-<meta name="description" content="Portafolio de Nooker: sistemas de punto de venta, plataformas web y herramientas a medida con Python, C# y JavaScript. Chihuahua, México.">
+<title>José Sebastián (Nook3r) · Portafolio de desarrollo</title>
+<meta name="description" content="José Sebastián (Nook3r), desarrollador en Chihuahua. Conoce El Horno, Daya Clothing y HUBHalcón, con demos y código cuando están disponibles.">
 <meta name="theme-color" content="#0e0c0a">
-<meta property="og:title" content="Nooker · Desarrollador full stack">
-<meta property="og:description" content="Software que se usa todos los días: POS, plataformas web y herramientas a medida.">
+<meta property="og:title" content="José Sebastián (Nook3r) · Portafolio de desarrollo">
+<meta property="og:description" content="Sistemas para pedidos, inventario y aprendizaje. Explora demos y código de proyectos reales.">
 <meta property="og:type" content="website">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e0c0a'/%3E%3Cpath d='M9 9l8 7-8 7' fill='none' stroke='%23f0a030' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M19 23h5' stroke='%23f0a030' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
+<style>
+  .prompt::after { animation-iteration-count: 4; }
+  .project-links { display: flex; flex-wrap: wrap; gap: .35rem .95rem; }
+  .project-links a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--amber); font-weight: 650; text-underline-offset: .22em; }
+  .card:not(.feature):hover { transform: none; }
+  .facts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  @media (max-width: 34rem) {
+    html { scroll-padding-top: 1rem; }
+    .top { position: static; }
+    .bar { align-items: flex-start; flex-direction: column; gap: .35rem; padding-block: .7rem; }
+    nav { gap: .15rem .45rem; }
+    nav a:not(.pill) { display: inline-flex; }
+    nav a { padding: .4rem .25rem; }
+  }
+</style>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#inicio" aria-label="Nooker, inicio"><span aria-hidden="true">&lt;\</span>NooKer<span aria-hidden="true">&gt;</span></a>
+    <a class="brand" href="#inicio" aria-label="Nook3r, inicio"><span aria-hidden="true">&lt;\</span>Nook3r<span aria-hidden="true">&gt;</span></a>
     <nav aria-label="Principal">
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
@@ -28,61 +43,51 @@
   </div>
 </header>
 
-<main id="contenido">
+<main id="contenido" tabindex="-1">
   <section id="inicio" class="hero wrap" aria-labelledby="h-hero">
-    <p class="prompt"><span aria-hidden="true">~/nooker $</span> whoami</p>
-    <h1 id="h-hero">Construyo software<br>que se usa <em>todos los días</em>.</h1>
-    <p class="lead">Desarrollador full stack en Chihuahua. Hago sistemas de punto de venta, plataformas web y herramientas a medida, con atención obsesiva a la experiencia de uso.</p>
+    <p class="prompt"><span aria-hidden="true">~/nooker $</span> José Sebastián · Desarrollador full stack</p>
+    <h1 id="h-hero">Software para el<br><em>trabajo de todos los días.</em></h1>
+    <p class="lead">Diseño y desarrollo herramientas para cobrar, organizar inventario y aprender. Me importa que el siguiente paso sea claro para quien las usa y que el código sea fácil de mantener.</p>
     <p class="cta">
-      <a class="btn primary" href="#proyectos">Ver proyectos</a>
-      <a class="btn" href="#contacto">Hablemos</a>
+      <a class="btn primary" href="#proyectos">Explorar proyectos</a>
+      <a class="btn" href="#contacto">Contactarme</a>
     </p>
     <dl class="facts">
       <div><dt>Base</dt><dd>Chihuahua, México</dd></div>
-      <div><dt>Trabajo con</dt><dd>Python · C# · JavaScript</dd></div>
-      <div><dt>Disponible para</dt><dd>Freelance y remoto</dd></div>
+      <div><dt>Enfoque</dt><dd>Comercio y educación</dd></div>
+      <div><dt>En los proyectos</dt><dd>Python · C# · TypeScript</dd></div>
     </dl>
   </section>
 
   <section id="proyectos" class="wrap" aria-labelledby="h-proy">
     <p class="kicker">01 / Proyectos</p>
-    <h2 id="h-proy">Lo que he construido</h2>
+    <h2 id="h-proy">Tres proyectos, tres problemas concretos</h2>
     <ul class="grid">
       <li class="card feature">
-        <p class="tag">Sistema completo</p>
+        <p class="tag">Comercio local · Demo pública</p>
         <h3>El Horno</h3>
-        <p>Tienda web, caja, administración y app de reparto para una panadería. Servidor Python con SQLite y sin dependencias, vistas separadas por rol, cinco repartidores con acceso propio, dinero calculado con precisión decimal y pruebas automáticas.</p>
+        <p>Una panadería necesita saber qué pedidos entraron, qué se cobró y qué falta repartir. El Horno reúne pedidos, caja, administración y reparto en cuatro módulos. El sistema operativo usa Python y SQLite; la demo es de solo exploración y no registra pedidos ni cobros.</p>
         <p class="stack">Python · SQLite · HTML/CSS/JS</p>
+        <div class="project-links">
+          <a href="https://mnooker.github.io/El-Horno/" aria-label="Ver la demo de El Horno">Ver demo</a>
+          <a href="https://github.com/MNooker/El-Horno" aria-label="Ver el código de El Horno">Ver código</a>
+        </div>
       </li>
       <li class="card">
-        <p class="tag">Educación</p>
-        <h3>HUBHalcón</h3>
-        <p>Plataforma educativa para UTPaquimé, con un sistema de diseño propio y un prototipo de 192 pantallas.</p>
-        <p class="stack">Diseño de producto · Frontend</p>
-      </li>
-      <li class="card">
-        <p class="tag">Escritorio</p>
-        <h3>Sistema de gestión y POS</h3>
-        <p>Aplicación de escritorio para inventario, ventas y administración de un negocio.</p>
-        <p class="stack">C# · WPF</p>
-      </li>
-      <li class="card">
-        <p class="tag">Restaurante</p>
-        <h3>Sitio de Lolo</h3>
-        <p>Sitio web con panel de administración para un restaurante de mariscos en Ascensión, Chihuahua.</p>
-        <p class="stack">Web · Panel admin</p>
-      </li>
-      <li class="card">
-        <p class="tag">Inmobiliaria</p>
-        <h3>Cúmulo Inmobiliario</h3>
-        <p>Interfaz web para presentar propiedades, con iconografía y animaciones cuidadas.</p>
-        <p class="stack">Web · UI · Animación</p>
-      </li>
-      <li class="card">
-        <p class="tag">Comercio</p>
+        <p class="tag">Comercio · Demo con datos ficticios</p>
         <h3>Daya Clothing</h3>
-        <p>Proyecto de tienda para una marca de ropa.</p>
-        <p class="stack">Web</p>
+        <p>Tienda de ropa y panel de gestión para seguir existencias, ventas, apartados y abonos. La vista de revisión permite recorrer el panel sin entrar a la operación real.</p>
+        <p class="stack">JavaScript · Supabase · Responsive</p>
+        <div class="project-links">
+          <a href="https://mnooker.github.io/Dayas/gestion/?revision=1" aria-label="Ver la demo de gestión de Daya Clothing">Ver demo</a>
+          <a href="https://github.com/MNooker/Dayas" aria-label="Ver el código de Daya Clothing">Ver código</a>
+        </div>
+      </li>
+      <li class="card">
+        <p class="tag">Educación · En desarrollo</p>
+        <h3>HUBHalcón</h3>
+        <p>Plataforma educativa para UTPaquimé. El trabajo en curso convierte conceptos de distintas carreras en laboratorios guiados con ejercicios y explicaciones. El prototipo es privado.</p>
+        <p class="stack">React · TypeScript · C# / .NET · PostgreSQL</p>
       </li>
     </ul>
   </section>
@@ -90,12 +95,11 @@
   <section id="sobre-mi" class="wrap two" aria-labelledby="h-sobre">
     <div>
       <p class="kicker">02 / Sobre mí</p>
-      <h2 id="h-sobre">José Sebastián, “Nooker”</h2>
+      <h2 id="h-sobre">José Sebastián, «Nook3r»</h2>
     </div>
     <div class="prose">
-      <p>T.S.U. en Sistemas y Entornos Virtuales. Me gusta transformar procesos desordenados en herramientas claras: código limpio, arquitecturas simples e interfaces que no estorban.</p>
-      <p>Creo que la mejor interfaz es la que el equipo aprende a usar en cinco minutos. Por eso reviso teclado, contraste, estados de error y pantallas móviles antes de dar algo por terminado.</p>
-      <p>Mi entorno de trabajo es Linux (Archcraft y CachyOS), personalizado a mi gusto: tonos ámbar sobre fondo oscuro, terminal y mucho teclado.</p>
+      <p>Me interesa el punto en el que el diseño de una interfaz cambia una tarea real: encontrar una venta, entender un resultado o retomar algo después de un error.</p>
+      <p>Cuando reviso una interfaz, pruebo el recorrido en móvil, la navegación con teclado y lo que ocurre cuando algo falla. Trabajo en Linux y uso Git para que los cambios se puedan revisar.</p>
     </div>
   </section>
 
@@ -103,17 +107,17 @@
     <p class="kicker">03 / Stack</p>
     <h2 id="h-stack">Herramientas</h2>
     <div class="cols">
-      <div class="panel"><h3>Backend</h3><ul><li>Python</li><li>C# / .NET</li><li>SQLite</li><li>Supabase</li></ul></div>
-      <div class="panel"><h3>Frontend</h3><ul><li>HTML y CSS modernos</li><li>JavaScript</li><li>Accesibilidad</li><li>Diseño de interfaces</li></ul></div>
+      <div class="panel"><h3>Backend</h3><ul><li>Python</li><li>C# / .NET</li><li>SQLite y PostgreSQL</li><li>Supabase</li></ul></div>
+      <div class="panel"><h3>Frontend</h3><ul><li>HTML y CSS modernos</li><li>TypeScript y React</li><li>Accesibilidad</li></ul></div>
       <div class="panel"><h3>Escritorio</h3><ul><li>WPF</li><li>Sistemas POS</li><li>Inventarios</li></ul></div>
-      <div class="panel"><h3>Entorno</h3><ul><li>Linux (Arch)</li><li>bspwm · Polybar</li><li>Git y GitHub</li></ul></div>
+      <div class="panel"><h3>Entorno</h3><ul><li>Linux (CachyOS)</li><li>Git y GitHub</li></ul></div>
     </div>
   </section>
 
   <section id="contacto" class="wrap contact" aria-labelledby="h-contacto">
     <p class="kicker">04 / Contacto</p>
     <h2 id="h-contacto">¿Tienes algo en mente?</h2>
-    <p class="lead">Cuéntame qué necesitas y te respondo con un plan claro y honesto.</p>
+    <p class="lead">Si tienes un proceso que te gustaría simplificar, escríbeme qué hace hoy tu equipo y qué parte le quita más tiempo.</p>
     <p class="cta">
       <a class="btn primary" href="mailto:nooker106@gmail.com">nooker106@gmail.com</a>
       <a class="btn" href="https://github.com/MNooker" rel="me noopener">GitHub</a>
@@ -122,7 +126,7 @@
 </main>
 
 <footer class="foot wrap">
-  <p>© <span id="y">2026</span> Nooker · Hecho a mano con HTML y CSS.</p>
+  <p>© <span id="y">2026</span> Nook3r · Hecho a mano con HTML y CSS.</p>
 </footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
