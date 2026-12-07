@@ -35,6 +35,7 @@ a{color:var(--primary)}
 .accent{color:var(--primary)}
 .lead{max-width:60ch;font-size:1.15rem;color:var(--muted)}
 .actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.actions.center{justify-content:center}
 
 .btn{display:inline-block;padding:.75rem 1.4rem;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--primary);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
